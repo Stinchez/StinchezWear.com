@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Stinchez Outfit</title>
+
+<style>
+
+body{
+font-family:Arial;
+margin:0;
+background:#f5f5f5;
+}
+
+header{
+background:black;
+color:white;
+padding:20px;
+text-align:center;
+font-size:28px;
+font-weight:bold;
+}
+
+.hero{
+text-align:center;
+padding:40px;
+background:#111;
+color:white;
+}
+
+.hero video{
+width:80%;
+max-width:700px;
+border-radius:10px;
+}
+
+.container{
+padding:40px;
+}
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+}
+
+.card{
+background:white;
+border-radius:10px;
+box-shadow:0 4px 10px rgba(0,0,0,0.1);
+padding:10px;
+text-align:center;
+}
+
+.card img{
+width:100%;
+border-radius:8px;
+}
+
+.card h3{
+margin:10px 0;
+}
+
+button{
+background:black;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:6px;
+cursor:pointer;
+}
+
+button:hover{
+background:#444;
+}
+
+.contact{
+background:black;
+color:white;
+text-align:center;
+padding:40px;
+margin-top:40px;
+}
+
+footer{
+text-align:center;
+padding:20px;
+font-size:14px;
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+STINCHEZ OUTFIT
+</header>
+
+<section class="hero">
+
+<h2>Latest Fashion Collection</h2>
+
+<video controls autoplay muted loop>
+<source src="https://www.w3schools.com/html/mov_bbb.mp4" type="video/mp4">
+</video>
+
+<p>Discover the best streetwear outfits</p>
+
+</section>
+
+
+<div class="container">
+
+<h2 style="text-align:center">🔥 Trending Outfits</h2>
+
+<div class="grid" id="outfits"></div>
+
+</div>
+
+
+<div class="contact">
+
+<h2>Contact & Orders</h2>
+
+<p>📞 Phone: 254705630132</p>
+
+<p>📧 Email: thuku495@gmail.com</p>
+
+<a href="https://wa.me/254705630132">
+<button>Order via WhatsApp</button>
+</a>
+
+</div>
+
+<footer>
+© 2026 Stinchez Outfit | All Rights Reserved
+</footer>
+
+
+<script>
+
+let container = document.getElementById("outfits")
+
+for(let i=1;i<=100;i++){
+
+container.innerHTML += `
+
+<div class="card">
+
+<img src="https://picsum.photos/300?random=${i}">
+
+<h3>Outfit #${i}</h3>
+
+<p>Ksh ${1500 + i*5}</p>
+
+<a href="https://wa.me/254705630132?text=I want Outfit ${i}">
+<button>Order</button>
+</a>
+
+</div>
+
+`
+
+}
+
+</script>
+
+</body>
+</html>
